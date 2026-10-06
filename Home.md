@@ -1,6 +1,6 @@
 #### 5주차 마일스톤
 - [[M5]SLI/SLO 설계 및 문서화]
-- [[M8]부하 테스트 시나리오 설계 및 구현](https://github.com/100-hours-a-week/KTB4-13th-CLOUD/wiki/%EB%B6%80%ED%95%98%ED%85%8C%EC%8A%A4%ED%8A%B8](https://github.com/100-hours-a-week/KTB4-13th-CLOUD/wiki/%5BM8%5D-%EB%B6%80%ED%95%98-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4-%EC%84%A4%EA%B3%84-%EB%B0%8F-%EA%B5%AC%ED%98%84))
+- [[M8]부하 테스트 시나리오 설계 및 구현](https://github.com/100-hours-a-week/KTB4-13th-CLOUD/wiki/%5BM8%5D-%EB%B6%80%ED%95%98-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4-%EC%84%A4%EA%B3%84-%EB%B0%8F-%EA%B5%AC%ED%98%84)
 
 #### 6주차 마일스톤
 
