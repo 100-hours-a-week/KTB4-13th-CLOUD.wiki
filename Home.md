@@ -8,4 +8,4 @@
 
 #### 7주차 마일스톤
 - [[M14] ECS 무중단 마이그레이션](https://github.com/100-hours-a-week/KTB4-13th-CLOUD/wiki/%5BM14%5D-ECS-%EB%AC%B4%EC%A4%91%EB%8B%A8-%EB%A7%88%EC%9D%B4%EA%B7%B8%EB%A0%88%EC%9D%B4%EC%85%98)
-- [[M14] ECS 무중단 마이그레이션 결과](결과)
+- [[M14] ECS 무중단 마이그레이션 결과](https://github.com/100-hours-a-week/KTB4-13th-CLOUD/wiki/%5BM14%5D-ECS-%EB%AC%B4%EC%A4%91%EB%8B%A8-%EB%A7%88%EC%9D%B4%EA%B7%B8%EB%A0%88%EC%9D%B4%EC%85%98-%EA%B2%B0%EA%B3%BC)
