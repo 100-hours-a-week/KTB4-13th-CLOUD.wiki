@@ -7,5 +7,5 @@
 - [[M12]병목지점 분석 및 비용 예측](https://github.com/100-hours-a-week/KTB4-13th-CLOUD/wiki/%5BM12%5D-V1-%EB%B3%91%EB%AA%A9%EC%A7%80%EC%A0%90-%EB%B6%84%EC%84%9D-%EB%B0%8F-%EB%B9%84%EC%9A%A9-%EC%98%88%EC%B8%A1)
 
 #### 7주차 마일스톤
-- [[M14] ECS 무중단 마이그레이션](https://github.com/100-hours-a-week/KTB4-13th-CLOUD/wiki/%5BM14%5D-ECS-%EB%AC%B4%EC%A4%91%EB%8B%A8-%EB%A7%88%EC%9D%B4%EA%B7%B8%EB%A0%88%EC%9D%B4%EC%85%98)
-- [[M14] ECS 무중단 마이그레이션 결과](https://github.com/100-hours-a-week/KTB4-13th-CLOUD/wiki/%5BM14%5D-EC2-%E2%86%92-ECS-%EB%AC%B4%EC%A4%91%EB%8B%A8-%EB%A7%88%EC%9D%B4%EA%B7%B8%EB%A0%88%EC%9D%B4%EC%85%98-%EA%B2%80%EC%A6%9D-%EA%B2%B0%EA%B3%BC)
+- [[M14] EC2 → ECS 무중단 마이그레이션](https://github.com/100-hours-a-week/KTB4-13th-CLOUD/wiki/%5BM14%5D-ECS-%EB%AC%B4%EC%A4%91%EB%8B%A8-%EB%A7%88%EC%9D%B4%EA%B7%B8%EB%A0%88%EC%9D%B4%EC%85%98)
+- [[M14] EC2 → ECS 무중단 마이그레이션 검증 결과](https://github.com/100-hours-a-week/KTB4-13th-CLOUD/wiki/%5BM14%5D-EC2-%E2%86%92-ECS-%EB%AC%B4%EC%A4%91%EB%8B%A8-%EB%A7%88%EC%9D%B4%EA%B7%B8%EB%A0%88%EC%9D%B4%EC%85%98-%EA%B2%80%EC%A6%9D-%EA%B2%B0%EA%B3%BC)
