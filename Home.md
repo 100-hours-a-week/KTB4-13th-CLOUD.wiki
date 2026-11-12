@@ -11,4 +11,4 @@
 - [[M14] EC2 → ECS 무중단 마이그레이션 검증 결과](https://github.com/100-hours-a-week/KTB4-13th-CLOUD/wiki/%5BM14%5D-EC2-%E2%86%92-ECS-%EB%AC%B4%EC%A4%91%EB%8B%A8-%EB%A7%88%EC%9D%B4%EA%B7%B8%EB%A0%88%EC%9D%B4%EC%85%98-%EA%B2%80%EC%A6%9D-%EA%B2%B0%EA%B3%BC)
 
 #### V3
-- [Grafana 접근 방식 개선: SSM -> Client VPN으로](https://github.com/100-hours-a-week/KTB4-13th-CLOUD/wiki/Grafana-%EC%A0%91%EA%B7%BC-%EB%B0%A9%EC%8B%9D-%EA%B0%9C%EC%84%A0:-SSM-%ED%8F%AC%ED%8A%B8-%ED%8F%AC%EC%9B%8C%EB%94%A9%EC%97%90%EC%84%9C-Client-VPN%EC%9C%BC%EB%A1%9C)
+- [Grafana 접속 방식 변경: SSM → Client VPN](https://github.com/100-hours-a-week/KTB4-13th-CLOUD/wiki/Grafana-%EC%A0%91%EA%B7%BC-%EB%B0%A9%EC%8B%9D-%EA%B0%9C%EC%84%A0:-SSM-%ED%8F%AC%ED%8A%B8-%ED%8F%AC%EC%9B%8C%EB%94%A9%EC%97%90%EC%84%9C-Client-VPN%EC%9C%BC%EB%A1%9C)
