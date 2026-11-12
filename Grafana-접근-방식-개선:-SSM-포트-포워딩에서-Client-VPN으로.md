@@ -1,0 +1,1 @@
+[Grafana 접근 방식 개선: SSM 포트 포워딩에서 Client VPN으로](https://github.com/100-hours-a-week/KTB4-13th-CLOUD/wiki/rmfkvksk)
